@@ -55,7 +55,7 @@ Añade la dependencia apuntando al repositorio de GitHub en tu `Cargo.toml`:
 
 ```toml
 [dependencies]
-motor = { git = "[https://github.com/Porcoiberico/hiper-library-np-complete](https://github.com/Porcoiberico/hiper-library-np-complete)" }
+motor = { git = "https://github.com/Porcoiberico/hiper-library-np-complete" }
 ```
 
 Después implementa `Problem` (y opcionalmente `MemeticProblem`) para tu dominio y llama a `run_parallel_with_q`, `run_memetic_async_with_q` o `run_memetic_sync_with_q`.
@@ -85,7 +85,7 @@ La suite unitaria de `motor` (`7/7` en verde) cubre:
 Clona el repositorio y compila en modo `release`:
 
 ```bat
-git clone [https://github.com/Porcoiberico/hiper-library-np-complete.git](https://github.com/Porcoiberico/hiper-library-np-complete.git)
+git clone https://github.com/Porcoiberico/hiper-library-np-complete.git
 cd hiper-library-np-complete
 cargo build --release --workspace
 ```
