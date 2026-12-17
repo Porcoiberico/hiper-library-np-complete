@@ -183,3 +183,14 @@ Todas las pruebas siguientes se ejecutaron en modo `--release` sobre una máquin
 ## Licencia
 
 Distribuido bajo licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+
+## Créditos y licencia
+
+Si utilizas, adaptas o te apoyas en **Hiper library for NP-Complete problems** (`motor` o `app`) en proyectos, trabajos académicos o publicaciones, se solicita dar crédito explícito indicando:
+
+- **Autor:** TU NOMBRE COMPLETO
+- **Proyecto:** Hiper library for NP-Complete problems
+- **Repositorio:** https://github.com/TU_USUARIO/hiper-library-np-complete
+
+Consulta el archivo [LICENSE](LICENSE) para ver los términos completos de uso y atribución.
+
