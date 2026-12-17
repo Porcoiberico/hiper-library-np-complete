@@ -1,0 +1,13 @@
+# Compilación de Rust
+/target/
+**/target/
+
+# Salidas temporales de benchmarks y tablas Q
+*.csv
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
