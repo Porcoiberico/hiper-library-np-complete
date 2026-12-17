@@ -34,7 +34,7 @@ MIT — consulta el archivo `LICENSE` en la raíz del repositorio.
 
 Si utilizas, adaptas o te apoyas en **Hiper library for NP-Complete problems** (`motor` o `app`) en proyectos, trabajos académicos o publicaciones, se solicita dar crédito explícito indicando:
 
-- **Autor:** TU NOMBRE COMPLETO
+- **Autor:** Miguel García Alcover
 - **Proyecto:** Hiper library for NP-Complete problems
 - **Repositorio:** https://github.com/TU_USUARIO/hiper-library-np-complete
 
