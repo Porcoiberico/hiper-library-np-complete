@@ -1,5 +1,9 @@
 # Hiper library for NP-Complete problems
 
+[![Crates.io](https://img.shields.io/crates/v/np-motor.svg)](https://crates.io/crates/np-motor)
+[![docs.rs](https://docs.rs/np-motor/badge.svg)](https://docs.rs/np-motor)
+
+
 Motor genérico y modular en **Rust** de metaheurísticas híbridas (Búsqueda Local, Tabú, Guided Local Search, VNS y Algoritmos Meméticos síncronos/asíncronos) con selección adaptativa de operadores mediante **aprendizaje por refuerzo (Q-learning compartido)**.
 
 El proyecto separa la librería genérica (`motor`) de los binarios de validación (`app`), demostrando el mismo motor sobre **tres dominios combinatorios distintos**:
@@ -49,9 +53,12 @@ El proyecto separa la librería genérica (`motor`) de los binarios de validaci�
 
 ---
 
-## Cómo usar la librería `motor` en otro proyecto
+## Instalación y uso (`np-motor`)
 
-Añade la dependencia apuntando al repositorio de GitHub en tu `Cargo.toml`:
+Añade la librería desde [crates.io](https://crates.io/crates/np-motor):
+
+```bash
+cargo add np-motor
 
 ```toml
 [dependencies]
