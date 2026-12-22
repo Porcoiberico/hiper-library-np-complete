@@ -1,9 +1,9 @@
 [package]
-name = "motor"
+name = "np-motor"
 version = "0.1.0"
 edition = "2021"
 description = "Hiper library for NP-Complete problems: motor genérico de metaheurísticas híbridas (LS/Tabu/GLS/VNS/Memético) con selección adaptativa por RL"
-license = "LicenseRef-Attribution"
+license-file = "LICENSE"
 repository = "https://github.com/Porcoiberico/hiper-library-np-complete"
 readme = "README.md"
 keywords = ["metaheuristics", "optimization", "csp", "memetic", "reinforcement-learning"]
