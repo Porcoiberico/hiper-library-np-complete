@@ -6,5 +6,5 @@ description = "Hiper library for NP-Complete problems: motor genérico de metahe
 license-file = "LICENSE"
 repository = "https://github.com/Porcoiberico/hiper-library-np-complete"
 readme = "README.md"
-keywords = ["metaheuristics", "optimization", "csp", "memetic", "reinforcement-learning"]
+keywords = ["metaheuristics", "optimization", "csp", "memetic", "q-learning"]
 categories = ["algorithms", "science"]
